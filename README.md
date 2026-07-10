@@ -1,59 +1,60 @@
 # Hi, I'm Hoang Minh Hong
 
-**Senior Flutter Developer** based in Ho Chi Minh City, Vietnam.
+**Senior Software Engineer, Mobile & Platform** based in Ho Chi Minh City, Vietnam.
 
-I build production mobile apps, reusable SDKs, and platform-heavy Flutter experiences. My strongest work is around Flutter architecture, mobile SDK integration, secure identity flows, desktop kiosk apps, camera/printer hardware integration, and production troubleshooting.
+I build production software across mobile apps, reusable SDKs, platform integrations, and device-heavy systems. My strongest work is around software architecture, API-driven application layers, secure identity flows, native/mobile SDKs, desktop kiosk apps, hardware integration, and production troubleshooting.
 
 [Email](mailto:harry.hoang2202@gmail.com) | [GitHub](https://github.com/harryhoang2202) | [CV PDF](exports/Hoang_Minh_Hong_CV.pdf)
 
 ## What I Bring
 
-- 6+ years building mobile products with Flutter, Dart, Swift, and native integrations.
-- Strong Flutter foundations: Clean Architecture, BLoC, Provider, dependency injection, typed routing, generated models, local storage, and API layers.
-- Hands-on experience with secure mobile flows: eKYC, document capture, face verification, liveness UI, biometrics, NFC, secure storage, and runtime integrity checks.
-- Comfortable with hardware and platform work: platform channels, iOS SDK packaging, Canon camera helpers, DNP printer control, FFmpeg media composition, Windows kiosk releases, and production device debugging.
-- Team experience across feature leadership, code review, architecture discussion, mentoring, QA support, and client-facing delivery.
+- 6+ years building production software with Flutter, Dart, Swift, REST APIs, Firebase/Supabase, and native platform integrations.
+- Strong engineering foundations: Clean Architecture, modular application layers, dependency injection, typed routing, generated models, local persistence, API clients, and maintainable release structures.
+- Hands-on experience with complex product domains: secure identity verification, eKYC, document capture, face verification, liveness, biometrics, NFC, payments, device workflows, and real-time app states.
+- Comfortable owning platform and system boundaries: mobile SDK packaging, native integration, camera/printer hardware, FFmpeg media processing, Windows kiosk releases, and production device debugging.
+- Team experience across technical design, feature leadership, code review, mentoring, QA support, backend coordination, and client-facing delivery.
 
 ## Core Stack
 
-**Mobile:** Flutter, Dart, Swift, SwiftUI, UIKit, Platform Channels  
-**Architecture:** Clean Architecture, MVVM, BLoC, Provider, GetIt, Injectable  
-**APIs & Data:** REST API, Dio, Retrofit, Firebase, Supabase, ObjectBox, Hive, Cloud Firestore  
+**Languages & Platforms:** Dart, Flutter, Swift, SwiftUI, UIKit, Windows Desktop, Platform Channels  
+**Architecture:** Clean Architecture, MVVM, modular design, BLoC, Provider, dependency injection, typed routing  
+**APIs & Data:** REST API, Dio, Retrofit, Firebase, Supabase, ObjectBox, Hive, Cloud Firestore, local-first persistence  
 **Security & Identity:** eKYC, biometrics, NFC, liveness, secure storage, runtime integrity checks  
+**Engineering:** SDK design, API integration, release readiness, production debugging, code review, documentation  
 **Tools:** Xcode, Android Studio, VS Code, Git, Postman, Melos, build_runner
 
 ## Featured Work
 
 ### eKYC iOS SDK
 
-Built a reusable iOS eKYC SDK for a Dubai-based client, covering SDK initialization, session handling, document verification, face verification, liveness, SDK-owned UI, callbacks, theming, localization, sandbox/production configuration, and error handling.
+Designed and built a reusable iOS eKYC SDK for a Dubai-based client, covering SDK initialization, session handling, document verification, face verification, liveness, SDK-owned UI, callbacks, theming, localization, sandbox/production configuration, and error handling.
 
 Key work:
 
-- Packaged the SDK as an XCFramework with an example app and integration documentation.
+- Designed the public SDK integration flow and packaged the SDK as an XCFramework with an example app and integration documentation.
 - Implemented document capture/upload, OCR review, face quality checks, liveness challenges, and media submission.
 - Added runtime integrity checks for jailbreak, debugger, hooking, simulator, and other risk signals.
 - Structured SDK modules across core, UI, capture, liveness, NFC, and utility layers.
 
 ### PhotoYoyo Photo Booth
 
-Led Flutter desktop kiosk development for a Windows-first event photo booth product.
+Led software development for a Windows-first event photo booth kiosk product built with Flutter, native helpers, camera/printer SDKs, and local runtime configuration.
 
 Key work:
 
 - Built the guest flow from standby through frame selection, capture, photo selection, print composition, and return-to-standby behavior.
 - Integrated Canon EDSDK camera helpers, DNP DP-DS620 printer queue/status control, FFmpeg media composition, and local event bundle validation.
-- Organized the product as a Melos workspace with shared packages for infrastructure, logging, BLoC/base layers, device helpers, and runtime configuration.
+- Organized the product as a Melos workspace with shared packages for infrastructure, logging, state management, device helpers, runtime configuration, and release support.
 - Supported production troubleshooting for camera connections, printer queue state, helper binaries, runtime paths, event configuration, and release builds.
 
 ### Lotte Omni Service / Changi App
 
-Delivered Flutter loyalty and rewards features for Lotte Singapore Duty Free at Changi Airport.
+Delivered production loyalty and rewards application features for Lotte Singapore Duty Free at Changi Airport.
 
 Key work:
 
 - Built secure authentication, lucky wheel/draw games, promotions, coupons, receipt scanning, transaction history, My Page, and push notifications.
-- Worked in Clean Architecture layers across presentation, domain, data, repositories, mappers, data sources, dependency injection, generated models, and API integration.
+- Worked across presentation, domain, data, repositories, mappers, data sources, dependency injection, generated models, API integration, and multi-environment release setup.
 - Integrated Firebase Analytics, Crashlytics, Messaging, Remote Config, secure storage, localization, responsive UI utilities, and multi-environment flavors.
 
 ### Red Boot App
@@ -77,11 +78,11 @@ Key work:
 
 ## The Kind Of Problems I Like
 
-- Turning complex product workflows into reliable Flutter applications.
-- Building reusable SDKs that client teams can integrate without guesswork.
-- Connecting mobile apps to native capabilities, device SDKs, and hardware systems.
-- Making app architecture understandable enough for teams to maintain under production pressure.
-- Debugging the tricky boundary between Flutter, native code, backend APIs, and real devices.
+- Turning complex product workflows into reliable production software.
+- Building reusable SDKs and platform components that client teams can integrate without guesswork.
+- Connecting applications to native capabilities, backend APIs, device SDKs, and hardware systems.
+- Making architecture understandable enough for teams to maintain under production pressure.
+- Debugging the tricky boundary between application code, native platforms, backend APIs, and real devices.
 
 ## Contact
 
